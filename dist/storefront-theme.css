@@ -57,38 +57,24 @@
   display: none;
 }
 
+.head .stationery-brand {
+  display: flex;
+  align-items: center;
+}
+
 .stationery-wordmark {
-  display: block;
-  position: relative;
-  width: clamp(132px, 18vw, 224px);
-  height: clamp(29px, 4.1vw, 49px);
-  overflow: hidden;
+  display: flex;
+  align-items: center;
+  width: clamp(94px, 12vw, 132px);
+  flex-shrink: 0;
 }
 
 .stationery-wordmark img {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  transform: translateY(-50%);
   display: block;
   width: 100%;
   height: auto;
 }
 
-.stationery-brand small {
-  margin-top: 0;
-}
-
-.head .stock-logo-light,
-[data-storefront-theme="charcoal"] .head .stock-logo-dark {
-  display: none;
-}
-
-[data-storefront-theme="charcoal"] .head .stock-logo-light {
-  display: block;
-}
-
 .footer-company .stationery-wordmark {
-  width: 140px;
-  height: 34px;
+  width: 112px;
 }
